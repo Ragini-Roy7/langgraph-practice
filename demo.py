@@ -28,3 +28,4 @@ g.add_edge("direct", END)
 
 app = g.compile()
 print(app.invoke({"question": "What is RAG?"})["answer"])
+
